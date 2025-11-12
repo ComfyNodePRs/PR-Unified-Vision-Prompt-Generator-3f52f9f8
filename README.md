@@ -1,4 +1,4 @@
-A prompt generator using various different LLM models
+A prompt generator for ComfyUI using various different LLM models
 
         'qwen2vl': [
             'Qwen/Qwen2-VL-2B-Instruct',
